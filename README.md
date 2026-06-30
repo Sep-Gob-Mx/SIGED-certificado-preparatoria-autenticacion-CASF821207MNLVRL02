@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CASF821207MNLVRL02
+CASF821207MNLVRL02
